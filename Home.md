@@ -47,7 +47,7 @@ $ git remote add upstream https://github.com/UNIZAR-30246-WebEngineering/lab1-gi
 ## Keep synced this repository
 Do the following steps to keep your repo synced.
 ```
-$ cd hello
+$ cd lab1-git-race
 $ git fetch upstream
 $ git checkout master
 $ git merge upstream/master
@@ -55,7 +55,7 @@ $ git merge upstream/master
 ## Setting up Gradle
 [Gradle](http://gradle.org/) is the building tool used in this course. It is like a Swiss Army knife for building software from the command line. _Gradle_ is configured by adding a file named `gradle.build` to the root directory of a project, which is a [Groovy](http://www.groovy-lang.org/) script. Please, refer to the [Gradle user guide](https://docs.gradle.org/current/userguide/installation.html) for its installation. Once it is installed just do a first run for checking the code:
 ```
-$ cd hello
+$ cd lab1-git-race
 $ gradle check
 ```
 ## Setting up Travis-CI
@@ -68,7 +68,7 @@ your name | your nia | [![Build Status](https://travis-ci.org/your-github-userna
 ```
 Next add your changes into your local repository:
 ```
-$ cd hello
+$ cd lab1-git-race
 $ git add -A
 $ git commit -m "with a concise description of the commit"
 ```
