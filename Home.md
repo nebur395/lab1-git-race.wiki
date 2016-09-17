@@ -1,4 +1,4 @@
-This is the repository that we will use for the first assignment of the course 2015-2016. This guide is command line oriented but your are free to use IDE like _Eclipse_ and _IntelliJ IDEA_ which have full support of the tools that we are going to use. We also assume that you have installed in your box _Java 8 JDK_.
+This is the repository that we will use for the first assignment of the course 2016-2017. This guide is command line oriented but your are free to use IDE like _Eclipse_ and _IntelliJ IDEA_ which have full support of the tools that we are going to use. We also assume that you have installed in your box _Java 8 JDK_.
 
 This is a speed competition. The quicker will do less work and will be more easily to them to pass it. You can browse the [src](../tree/master/src) folder. The code is not documented and I expect that you document it without breaking it. Each should add a few lines (minimum 100 words) that provide __NEW__ and __CORRECT__ documentation and code to the code and to [description.md](../tree/master/description.md). The topics expected are:
 * How to build the code
