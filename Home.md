@@ -41,7 +41,7 @@ Forking this repository is very easy. First click on the right-top corner of the
 Next you need to keep your fork synced. We assume here that you have set up _git_ in your computer.
 ```
 $ git clone https://github.com/your-github-username/lab1-git-race
-$ cd hello
+$ cd lab1-git-race
 $ git remote add upstream https://github.com/UNIZAR-30246-WebEngineering/lab1-git-race.git
 ```
 ## Keep synced this repository
@@ -72,7 +72,7 @@ $ cd lab1-git-race
 $ git add -A
 $ git commit -m "with a concise description of the commit"
 ```
-And then push them to your online _hello_ repository in __GitHub__:
+And then push them to your online _lab1-git-race_ repository in __GitHub__:
 ```
 $ git push
 ```
@@ -83,7 +83,7 @@ The file `README.md` in your _GitHub_ repository will be updated and _Travis-CI_
 Now is time to review the code and look for relevant and correct information. Once your have updated locally ensure that you code works with `gradle check` and if it works do a `git push`.
 
 ## Do a pull request
-Finally, you must make a pull request. Go to your `your-github-username/hello` repository in __GitHub__ and click on the green icon on the left. Create a pull request so that we can check your changes and accept them in this repository. If everything is ok, your changes will be added. If not, you will receive a message explaining why not. 
+Finally, you must make a pull request. Go to your `your-github-username/lab1-git-race` repository in __GitHub__ and click on the green icon on the left. Create a pull request so that we can check your changes and accept them in this repository. If everything is ok, your changes will be added. If not, you will receive a message explaining why not. 
 
 The most three common reason for rejecting your request are:
 * You are not adding __NEW__ and __CORRECT__ information.
